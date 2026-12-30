@@ -24,7 +24,7 @@ Explanation: s1 and s2 are printed with the - symbol in between.
 **Language:** Python  
 **Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T17:52:43.684Z  
+**Submitted:** 2026-12-30T17:53:23.498Z  
 
 ```py
 s1 = input()
@@ -32,7 +32,7 @@ s2 = input()
 separator = input()
 
 # code here
-print(s1, s2, sep=separator)
+print(s1 + separator+s2)
 ```
 
 ---
