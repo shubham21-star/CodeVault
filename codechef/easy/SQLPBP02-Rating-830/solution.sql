@@ -1,0 +1,3 @@
+-- your code goes here
+SELECT COUNT(genre) AS fiction_count FROM Books
+WHERE genre = 'Fiction';
