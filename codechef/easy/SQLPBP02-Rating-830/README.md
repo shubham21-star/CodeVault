@@ -35,11 +35,11 @@ Table name: **`Books`**
 **Language:** SQL  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-30T17:35:07.115Z  
+**Submitted:** 2026-12-30T17:35:26.486Z  
 
 ```sql
 -- your code goes here
-SELECT COUNT(genre) AS fiction_count FROM Books
+SELECT COUNT(*) AS fiction_count FROM Books
 WHERE genre = 'Fiction';
 ```
 
